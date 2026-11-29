@@ -16,17 +16,17 @@
     <line x1="24" y1="44" x2="416" y2="44" stroke="#d1d9e0"/>
     <mask id="bar"><rect x="24" y="66" width="392" height="9" rx="4.5" fill="#fff"/></mask>
   <g mask="url(#bar)">
-    <rect x="24.00" y="66" width="208.42" height="9" fill="#3572A5"/>
-    <rect x="232.42" y="66" width="87.99" height="9" fill="#DA5B0B"/>
-    <rect x="320.41" y="66" width="43.58" height="9" fill="#ff3e00"/>
-    <rect x="363.99" y="66" width="21.79" height="9" fill="#3178c6"/>
-    <rect x="385.78" y="66" width="15.92" height="9" fill="#87AED7"/>
-    <rect x="401.70" y="66" width="6.20" height="9" fill="#f1e05a"/>
-    <rect x="407.90" y="66" width="8.10" height="9" fill="#59636e"/>
+    <rect x="24.00" y="66" width="208.33" height="9" fill="#3572A5"/>
+    <rect x="232.33" y="66" width="87.95" height="9" fill="#DA5B0B"/>
+    <rect x="320.28" y="66" width="43.69" height="9" fill="#ff3e00"/>
+    <rect x="363.96" y="66" width="21.78" height="9" fill="#3178c6"/>
+    <rect x="385.74" y="66" width="15.91" height="9" fill="#87AED7"/>
+    <rect x="401.66" y="66" width="6.25" height="9" fill="#f1e05a"/>
+    <rect x="407.91" y="66" width="8.09" height="9" fill="#59636e"/>
   </g>
     <circle cx="28" cy="104" r="4.5" fill="#3572A5"/>
     <text x="40" y="108" class="k">Python</text>
-    <text x="200" y="108" class="s" text-anchor="end">53.2%</text>
+    <text x="200" y="108" class="s" text-anchor="end">53.1%</text>
     <circle cx="228" cy="104" r="4.5" fill="#DA5B0B"/>
     <text x="240" y="108" class="k">Jupyter Notebook</text>
     <text x="400" y="108" class="s" text-anchor="end">22.4%</text>
