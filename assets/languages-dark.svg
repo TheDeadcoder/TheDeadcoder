@@ -16,12 +16,12 @@
     <line x1="24" y1="44" x2="416" y2="44" stroke="#3d444d"/>
     <mask id="bar"><rect x="24" y="66" width="392" height="9" rx="4.5" fill="#fff"/></mask>
   <g mask="url(#bar)">
-    <rect x="24.00" y="66" width="207.15" height="9" fill="#3572A5"/>
-    <rect x="231.15" y="66" width="87.45" height="9" fill="#DA5B0B"/>
-    <rect x="318.60" y="66" width="45.21" height="9" fill="#ff3e00"/>
-    <rect x="363.81" y="66" width="21.66" height="9" fill="#3178c6"/>
-    <rect x="385.47" y="66" width="15.82" height="9" fill="#87AED7"/>
-    <rect x="401.29" y="66" width="6.55" height="9" fill="#f1e05a"/>
+    <rect x="24.00" y="66" width="207.10" height="9" fill="#3572A5"/>
+    <rect x="231.10" y="66" width="87.43" height="9" fill="#DA5B0B"/>
+    <rect x="318.54" y="66" width="45.23" height="9" fill="#ff3e00"/>
+    <rect x="363.77" y="66" width="21.65" height="9" fill="#3178c6"/>
+    <rect x="385.43" y="66" width="15.82" height="9" fill="#87AED7"/>
+    <rect x="401.25" y="66" width="6.60" height="9" fill="#f1e05a"/>
     <rect x="407.85" y="66" width="8.15" height="9" fill="#9198a1"/>
   </g>
     <circle cx="28" cy="104" r="4.5" fill="#3572A5"/>
